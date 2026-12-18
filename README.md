@@ -1,3 +1,5 @@
+> **Current portfolio role — source donor, not a separate customer product.** Chatbot and WorkCore source donor: recover conversational UI, customer PWA and governed action contracts into Titan Zero's shared runtime. The sole production business application is [Titan Zero](https://github.com/Masterleeaus/Titan-Zero), governed by its [final architecture](https://github.com/Masterleeaus/Titan-Zero/blob/main/docs/FINAL_PRODUCT_ARCHITECTURE.md). Preserve original source, tests, licensing and provenance. The engineering description below documents this donor, not an independent launch or deployment mandate.
+
 ![Clean-Hub — governed AI business operations over a company-scoped WorkCore action kernel](docs/images/clean-hub-banner.svg)
 
 <div align="center">
