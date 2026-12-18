@@ -20,6 +20,12 @@
 
 ---
 
+## Relationship to the final Titan Zero architecture
+
+Clean-Hub is a governed Laravel source/reference donor for compatible WorkCore action, service-commerce, field and chatbot/PWA primitives. The target service-business product is the single native TypeScript Titan Zero application; no separate Clean-Hub runtime, data writer, login or hosted subscription is part of that target. Preserve donor evidence, source and original tests; integrate only compatible licensed capabilities through native authority (#615, #629, #735, #788, #795).
+
+[Canonical product roadmap](https://github.com/Masterleeaus/Titan-Zero/issues/615) · [Final product architecture](https://github.com/Masterleeaus/Titan-Zero/blob/docs/final-product-architecture-20261218/docs/FINAL_PRODUCT_ARCHITECTURE.md).
+
 ## Overview
 
 Clean-Hub combines a conversational AI layer with WorkCore business domains for customers, properties, workforce, scheduling, service operations, finance, and field workflows.
